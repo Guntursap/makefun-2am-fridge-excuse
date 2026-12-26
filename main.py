@@ -9,7 +9,8 @@ report instead. The timestamp (``02:00``) puts us in the scene, the
 telemetry (``cooling normal``) clears the appliance, ``snacks extinct``
 escalates an empty shelf into a species-level event, and the landing
 turns the report on the person reading it: the prime suspect is the
-one currently holding the door open. Every word is either fridge
+one currently holding the door open — again, a repeat offender.
+Every word is either fridge
 voice, scene-setting, or part of that final accusation.
 
 Output: the line is printed to stdout and, when MAKEFUN_OUTPUT_DIR is
@@ -19,7 +20,7 @@ that directory. Deterministic, standard library only, no network.
 
 import os
 
-LINE = "02:00 status: cooling normal, snacks extinct, suspect holding my door open."
+LINE = "02:00 status: cooling normal, snacks extinct, prime suspect holding my door open again."
 
 MAX_WORDS = 15  # brief: under 15 words
 
